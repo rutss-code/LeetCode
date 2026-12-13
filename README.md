@@ -42,7 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3163-string-compression-iii](https://github.com/rutss-code/DSA-LEARNING/tree/master/3163-string-compression-iii) |
-## Math
+## Recursion
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/rutss-code/DSA-LEARNING/tree/master/0231-power-of-two) |
