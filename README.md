@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/rutss-code/DSA-LEARNING/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/rutss-code/DSA-LEARNING/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rutss-code/DSA-LEARNING/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/rutss-code/DSA-LEARNING/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/rutss-code/DSA-LEARNING/tree/master/0234-palindrome-linked-list) |
 ## Dynamic Programming
 |  |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/rutss-code/DSA-LEARNING/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rutss-code/DSA-LEARNING/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/rutss-code/DSA-LEARNING/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/rutss-code/DSA-LEARNING/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/rutss-code/DSA-LEARNING/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
@@ -85,4 +87,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/rutss-code/DSA-LEARNING/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rutss-code/DSA-LEARNING/tree/master/0142-linked-list-cycle-ii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/rutss-code/DSA-LEARNING/tree/master/0148-sort-list) |
+## Sorting
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/rutss-code/DSA-LEARNING/tree/master/0148-sort-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/rutss-code/DSA-LEARNING/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
