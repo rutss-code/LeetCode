@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/rutss-code/DSA-LEARNING/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/rutss-code/DSA-LEARNING/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/rutss-code/DSA-LEARNING/tree/master/0234-palindrome-linked-list) |
 ## Monotonic Stack
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/rutss-code/DSA-LEARNING/tree/master/0020-valid-parentheses) |
 | [3163-string-compression-iii](https://github.com/rutss-code/DSA-LEARNING/tree/master/3163-string-compression-iii) |
 ## Recursion
 |  |
@@ -99,4 +101,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/rutss-code/DSA-LEARNING/tree/master/0148-sort-list) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/rutss-code/DSA-LEARNING/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
